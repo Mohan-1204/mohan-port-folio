@@ -15,8 +15,8 @@ const HeroSection = () => {
               Aspiring Full Stack Developer & Software Tester
             </h2>
             <p className="text-muted-foreground max-w-lg mb-8 leading-relaxed animate-fade-up" style={{ animationDelay: "0.3s" }}>
-              Currently pursuing B.Tech in Information Technology, undergoing training in Full Stack Development 
-              and Software Testing. Actively seeking opportunities that match my skills and career goals.
+              Recently completed my graduation B.Tech in Information Technology.After graduation,joined Besant Technologies and learnt Full Stack Development 
+              & Software Testing training.Now actively seeking opportunities that match my skills and career goals.
             </p>
             <div className="flex flex-wrap gap-4 justify-center md:justify-start animate-fade-up" style={{ animationDelay: "0.4s" }}>
               <a
